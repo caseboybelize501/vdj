@@ -1,0 +1,8 @@
+{
+  "name": "CASEBOY VDJ - Professional Video Mixing System",
+  "description": "A high-performance dual-deck video mixing interface with crossfader, sound pads, and AI-powered mix suggestions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
